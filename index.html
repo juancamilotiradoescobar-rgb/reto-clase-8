@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IceDream - Helados Deliciosos</title>
+    <!-- vinculo el archivo css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================= -->
+    <!-- ENCABEZADO (HEADER) -->
+    <!-- ========================= -->
+    <header>
+        <!-- Logo de la empresa (texto simple) -->
+        <h1>IceDream</h1>
+
+        <!-- Menú de navegación -->
+        <nav>
+            <!-- Lista de enlaces de navegación -->
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sabores">Sabores</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========================= -->
+    <!-- SECCIÓN PRINCIPAL (HERO) -->
+    <!-- ========================= -->
+    <section id="inicio">
+        <!-- Título llamativo -->
+        <h2>¡El sabor de tus sueños en cada cucharada!</h2>
+
+        <!-- Texto promocional -->
+        <p>Descubre nuestros helados artesanales hechos con ingredientes naturales y mucho amor.</p>
+
+        <!-- Imagen representativa -->
+        <img src="https://via.placeholder.com/600x300" alt="Helados deliciosos de IceDream">
+    </section>
+
+    <!-- ========================= -->
+    <!-- SECCIÓN DE PRODUCTOS -->
+    <!-- ========================= -->
+    <section id="sabores">
+        <h2>Nuestros Sabores</h2>
+
+        <!-- Contenedor de productos -->
+        <!-- Cada producto se representa con un <article> -->
+        
+        <article>
+            <h3>Chocolate Clásico</h3>
+            <img src="https://via.placeholder.com/200" alt="Helado de chocolate">
+            <p>Delicioso helado de chocolate con cacao 100% natural.</p>
+        </article>
+
+        <article>
+            <h3>Fresa Fresca</h3>
+            <img src="https://via.placeholder.com/200" alt="Helado de fresa">
+            <p>Hecho con fresas frescas seleccionadas cuidadosamente.</p>
+        </article>
+
+        <article>
+            <h3>Vainilla Suprema</h3>
+            <img src="https://via.placeholder.com/200" alt="Helado de vainilla">
+            <p>Un clásico suave y cremoso con auténtica vainilla.</p>
+        </article>
+    </section>
+
+    <!-- ========================= -->
+    <!-- SECCIÓN SOBRE NOSOTROS -->
+    <!-- ========================= -->
+    <section id="nosotros" class="notros">
+        <h2>Sobre Nosotros</h2>
+
+        <!-- Párrafo descriptivo de la empresa -->
+        <p>
+            En IceDream creemos que cada helado cuenta una historia. Desde nuestros inicios,
+            nos hemos dedicado a crear sabores únicos utilizando ingredientes de alta calidad.
+            Nuestra misión es brindar momentos dulces e inolvidables a cada cliente.
+        </p>
+    </section>
+
+    <!-- ========================= -->
+    <!-- SECCIÓN DE CONTACTO -->
+    <!-- ========================= -->
+    <section class="conta" id="contacto">
+        <h2>Contáctanos</h2>
+
+        <!-- Formulario de contacto -->
+        <form action="#" method="post">
+            <!-- Campo para nombre -->
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <!-- Campo para email -->
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <!-- Campo para mensaje -->
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4" cols="30" required></textarea><br><br>
+
+            <!-- Botón de envío -->
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- ========================= -->
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <!-- ========================= -->
+    <footer>
+        <!-- Información de copyright -->
+        <p>&copy; 2026 IceDream. Todos los derechos reservados.</p>
+
+        <!-- Enlaces a redes sociales -->
+        <p>
+            Síguenos en:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+
+</body>
+</html>
